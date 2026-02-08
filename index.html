@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Multiplier Machine</title>
+  <meta name="description" content="The Multiplier Machine makes 0→1 faster and easier, and 1→N smoother and scalable." />
+  <meta name="theme-color" content="#0b0f17" />
+
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --card:#101827;
+      --text:#eaf0ff;
+      --muted:#a9b4c7;
+      --line:rgba(255,255,255,.12);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --r:18px;
+      --max: 980px;
+      --grad: linear-gradient(135deg,#7c3aed,#22d3ee);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";}
+    a{color:inherit;text-decoration:none}
+    a:hover{opacity:.9}
+    .wrap{max-width:var(--max);margin:0 auto;padding:22px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2px}
+    .dot{width:12px;height:12px;border-radius:999px;background:var(--grad)}
+    .links{display:flex;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+    .links a{padding:8px 10px;border:1px solid transparent;border-radius:999px}
+    .links a:hover{border-color:var(--line);background:rgba(255,255,255,.04);color:var(--text)}
+    .hero{padding:56px 0 20px}
+    .kicker{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);
+      background:rgba(255,255,255,.03);padding:8px 12px;border-radius:999px;color:var(--muted);font-size:13px}
+    h1{font-size:52px;line-height:1.05;margin:16px 0 14px;letter-spacing:-1px}
+    .sub{max-width:720px;color:var(--muted);font-size:18px;line-height:1.65;margin:0 0 22px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:12px 14px;border-radius:12px;border:1px solid var(--line);
+      background:rgba(255,255,255,.04);font-weight:650}
+    .btn.primary{border-color:transparent;background:var(--grad);color:#081019}
+    .btn:hover{transform:translateY(-1px)}
+    .section{padding:22px 0}
+    .section h2{font-size:20px;margin:0 0 10px;letter-spacing:-.2px}
+    .muted{color:var(--muted);line-height:1.65}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+      box-shadow:var(--shadow);padding:18px}
+    .card h3{margin:0 0 8px;font-size:16px}
+    .two .card{grid-column: span 6}
+    .three .card{grid-column: span 4}
+    .divider{height:1px;background:var(--line);margin:14px 0}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .tag{font-size:12px;color:var(--muted);border:1px solid var(--line);
+      padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.03)}
+    .foot{padding:22px 0 42px;color:var(--muted);font-size:13px}
+    .split{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media (max-width: 900px){
+      h1{font-size:40px}
+      .two .card, .three .card{grid-column: span 12}
+    }
+  </style>
+</head>
+
+<body>
+  <header class="wrap">
+    <nav class="nav">
+      <div class="brand">
+        <span class="dot" aria-hidden="true"></span>
+        <span>The Multiplier Machine</span>
+      </div>
+      <div class="links">
+        <a href="#what">What</a>
+        <a href="#why">Why</a>
+        <a href="#culture">Culture</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="kicker">AI Innovation Lab • 0→1 & 1→N • Builder leverage</div>
+      <h1>Make 0→1 effortless.<br/>Make 1→N scalable.</h1>
+      <p class="sub">
+        Everyone has great ideas. The real barrier is the technology and knowledge gap.
+        With AI, we can fill those gaps—so you can build what you believe in.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Start a conversation</a>
+        <a class="btn" href="#what">How we help</a>
+      </div>
+      <div class="tags" aria-label="focus areas">
+        <span class="tag">Vibe coding</span>
+        <span class="tag">Agentic workflows</span>
+        <span class="tag">Reliability & eval</span>
+        <span class="tag">Systems & scale</span>
+      </div>
+    </section>
+
+    <!-- WHAT -->
+    <section id="what" class="section two">
+      <h2>What we do</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Zero → One</h3>
+          <p class="muted">
+            Turn an idea into a working prototype quickly—closing implementation gaps with AI and practical engineering.
+          </p>
+          <div class="divider"></div>
+          <p class="muted"><strong>Outcome:</strong> something real you can demo, test, and iterate.</p>
+        </div>
+        <div class="card">
+          <h3>One → N</h3>
+          <p class="muted">
+            Transform a prototype into a durable system—clean architecture, reproducible workflows, and scalable ops.
+          </p>
+          <div class="divider"></div>
+          <p class="muted"><strong>Outcome:</strong> a product that grows smoothly without collapsing under complexity.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section id="why" class="section">
+      <h2>Why we exist</h2>
+      <div class="card">
+        <p class="muted" style="margin:0;">
+          In the AI era, you don’t have to “work for someone” to create impact—you can work for your own vision.
+          The Multiplier Machine is here to unlock infinite possibilities by reducing the cost of building and increasing
+          the ceiling of what one person can create.
+        </p>
+      </div>
+    </section>
+
+    <!-- HOW (minimal, optional) -->
+    <section class="section three" aria-label="how we work">
+      <h2>How we work</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AI as leverage</h3>
+          <p class="muted">Agents and tools that help you ship, not just brainstorm.</p>
+        </div>
+        <div class="card">
+          <h3>Proof over hype</h3>
+          <p class="muted">Fast prototypes, measurable progress, and correctness checks.</p>
+        </div>
+        <div class="card">
+          <h3>Systems mindset</h3>
+          <p class="muted">What works once should work repeatedly—and scale cleanly.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CULTURE -->
+    <section id="culture" class="section">
+      <h2>Culture</h2>
+      <div class="card">
+        <p class="muted" style="margin:0 0 12px;">
+          We believe everyone ultimately works for themselves. We gather under The Multiplier Machine because we share
+          the same mission: build leverage that makes creation faster, easier, and more scalable.
+        </p>
+        <div class="tags">
+          <span class="tag">Ownership mindset</span>
+          <span class="tag">High agency</span>
+          <span class="tag">Builders first</span>
+          <span class="tag">Compounding systems</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="card">
+        <div class="split">
+          <div>
+            <p class="muted" style="margin:0 0 6px;">Email</p>
+            <p style="margin:0;font-weight:800;font-size:18px;">
+              <a href="mailto:contact@themultipliermachine.com">contact@themultipliermachine.com</a>
+            </p>
+          </div>
+          <div>
+            <p class="muted" style="margin:0 0 6px;">Links</p>
+            <p style="margin:0;font-weight:800;font-size:18px;">
+              <a href="#" style="margin-right:12px;">GitHub</a>
+              <a href="#" style="margin-right:12px;">LinkedIn</a>
+              <a href="#">X</a>
+            </p>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <p class="muted" style="margin:0;">
+          Send a short note: what you’re building, where you’re stuck (0→1 or 1→N), and any links (repo/demo).
+        </p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="divider"></div>
+      <div class="split">
+        <div>© <span id="y"></span> The Multiplier Machine</div>
+        <div>0→1 faster • 1→N smoother</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
